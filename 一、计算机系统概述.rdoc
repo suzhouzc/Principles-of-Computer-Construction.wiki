@@ -1,0 +1,44 @@
+* 硬件的发展
+https://user-images.githubusercontent.com/98954528/180167174-ba19f085-7ced-4eb2-9b21-787e6148f4e6.png
+
+* 硬件的基本组成（冯诺依曼机--以运算器为中心）
+https://user-images.githubusercontent.com/98954528/180168626-590cccb2-7d18-4e8b-a7cf-ea80b9b8a697.png
+https://user-images.githubusercontent.com/98954528/180169110-6180dab8-9bf5-48c1-b0d8-6b1e68cca98a.png
+
+* 现代计算机的结构（以存储器为中心）
+https://user-images.githubusercontent.com/98954528/180170388-e4a2f1a0-ea74-461a-9518-24018968876c.png
+* 主存储器的基本组成
+https://user-images.githubusercontent.com/98954528/180173961-33d3cd1e-f270-4cb4-9764-5e7a74ba756d.png
+* 运算器的基本组成
+https://user-images.githubusercontent.com/98954528/180174598-3e7b5a4d-6307-4e8e-9948-4263e2d08c21.png
+* 控制器的基本组成
+https://user-images.githubusercontent.com/98954528/180177115-f658df7e-cb43-484e-8aaa-8a4075464e47.png
+
+* 工作过程
+（1）
+https://user-images.githubusercontent.com/98954528/180181369-765e1730-b52b-4d8e-8715-c6781d958f85.png
+（2）
+https://user-images.githubusercontent.com/98954528/180181485-a5279a5f-e9f1-4b9e-8141-4876b5e6c76c.png
+（3）
+https://user-images.githubusercontent.com/98954528/180181580-03ae946f-418d-442f-bc75-9eee6182eb06.png
+（4）
+https://user-images.githubusercontent.com/98954528/180181690-38779e3c-3f7d-4469-8b74-6439b265f0fb.png
+（5）
+https://user-images.githubusercontent.com/98954528/180181791-14d01bac-2a00-4249-920d-092514320f23.png
+
+* 总容量
+https://user-images.githubusercontent.com/98954528/180188008-a03bc4d8-1e9a-4e69-bb06-c4691e6b4b34.png
+* CPU性能指标（CPU）
+https://user-images.githubusercontent.com/98954528/180237743-8963962d-938e-4b73-a5e0-3d7ab6147720.png
+
+
+
+
+
+
+
+
+
+
+
+
