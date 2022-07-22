@@ -1,0 +1,5 @@
+* 各种码的基本特性
+https://user-images.githubusercontent.com/98954528/180421237-428444b8-b612-49e2-99fc-bf44beb3559f.png
+* 定点小数、定点整数
+https://user-images.githubusercontent.com/98954528/180421968-b3fb15d6-6d12-4618-ac9b-8ef4e83da0af.png
+
