@@ -2,4 +2,13 @@
 https://user-images.githubusercontent.com/98954528/180421237-428444b8-b612-49e2-99fc-bf44beb3559f.png
 * 定点小数、定点整数
 https://user-images.githubusercontent.com/98954528/180421968-b3fb15d6-6d12-4618-ac9b-8ef4e83da0af.png
+* 基本逻辑运算
+https://user-images.githubusercontent.com/98954528/180608837-7af4bf31-d3fa-4366-ba28-dfe473f4be84.png
+* 复合逻辑
+https://user-images.githubusercontent.com/98954528/180608873-030fa6ab-b262-429c-ab5a-b1d1c42650b2.png
+* 奇偶校验
+https://user-images.githubusercontent.com/98954528/180608948-aadcc8c5-c2f6-4b45-9d89-5f39acbf527b.png
+
+
+
 
