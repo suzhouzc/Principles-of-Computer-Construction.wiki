@@ -17,6 +17,9 @@ https://user-images.githubusercontent.com/98954528/180653630-f086cc90-2100-49d0-
 https://user-images.githubusercontent.com/98954528/180653765-4b39548e-7095-4a8b-bd3f-a2f8a13f8239.png
 * 原码与补码的一位乘法
 https://user-images.githubusercontent.com/98954528/181040259-d14e0367-27c7-4959-ab67-930c2b80e218.png
+* 原码与补码的除法运算
+https://user-images.githubusercontent.com/98954528/182626296-bf8a3257-610e-4381-91e6-db2d6ad6d6b5.png)
+
 
 
 
