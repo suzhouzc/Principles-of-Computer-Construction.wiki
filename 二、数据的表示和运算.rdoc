@@ -25,6 +25,13 @@ https://user-images.githubusercontent.com/98954528/183280801-871160ad-f7e5-4768-
 https://user-images.githubusercontent.com/98954528/183281882-11ed3fbf-8631-4981-884c-a9fa7b5e9732.png
 https://user-images.githubusercontent.com/98954528/183284340-10b9ff41-0ce7-47cd-b4d3-0d8c9fbc5c12.png
 
+* 手算浮点数的加减
+https://user-images.githubusercontent.com/98954528/183441063-1e9dd533-8b8d-475e-a2b5-c116c171db3c.png
+
+* 强制类型转换
+https://user-images.githubusercontent.com/98954528/183441313-9cc5d730-4ac2-4a7f-bde7-10c5df79a6c4.png
+
+
 
 
 
