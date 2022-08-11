@@ -1,2 +1,4 @@
 * 主存-辅存：实现虚拟存储系统，解决了主存容量不够的问题。
 * Cash-主存：解决了主存与CPU速度不匹配的问题
+* DRAM vs SRAM(“刷新”是由存储器独立完成，不需要CPU控制)---------地址线复用技术导致地址线、地址引脚减半  现在的主存通常采用SDRAM芯片
+https://user-images.githubusercontent.com/98954528/184099297-df516cd0-7dc4-4b04-b3e7-932da6fc5311.png
